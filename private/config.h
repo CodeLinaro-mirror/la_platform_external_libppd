@@ -243,3 +243,4 @@
 #  define CUPS_SRAND(v) srand(v)
 #endif /* HAVE_ARC4RANDOM */
 
+#define HAVE_PTHREAD_H 1
