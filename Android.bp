@@ -40,6 +40,8 @@ cc_library_shared {
     ],
 
     exclude_srcs: [
+        // Exclude this since we don't ever use the PPD generator functions and they have vulnerabilities.
+        "ppd/ppd-generator.c",
         "ppd/testppd.c",
         "ppd/testdriver.c",
         "ppd/testppdfile.c",
